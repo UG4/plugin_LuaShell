@@ -162,8 +162,8 @@ InitUGPlugin_LuaShell(Registry* reg, string grp)
 	grp.append("LuaShell");
 
 	RegisterDefaultLuaBridge(reg);
-	
-	typedef LuaShell	T;
+
+	using T = LuaShell;
 	reg->add_class_<T>("LuaShell", grp)
 		.add_constructor()
 		.add_method("reset", &T::reset)
